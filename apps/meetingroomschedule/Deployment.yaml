@@ -24,7 +24,7 @@ spec:
       containers:
         - name: meetingroomschedule
           # CI 會用 sed 換掉下一行的 tag，格式請勿更動（不要加行尾註解）
-          image: ghcr.io/changken/meetingroomschedule:ec4d3c3328f46ce64f65213740ad2b797bcc6a8e
+          image: ghcr.io/changken/meetingroomschedule:4414ef1c083e2524762453608114f8fccf8decae
           ports:
             - containerPort: 8080
           env:
